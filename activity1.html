@@ -1,0 +1,14 @@
+<p id="first"></p>
+<p id="second"></p>
+
+<script>
+let locations = ["Dhaka", "Chittagong", "Khulna", "Rajshahi"];
+
+first.innerHTML = locations;
+
+let newLocations = locations.map(loc => loc + " City");
+
+newLocations.sort();
+
+second.innerHTML = newLocations;
+</script>
